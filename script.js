@@ -197,7 +197,6 @@ const duePets = pets.filter((pet) => {
   return isTreatmentDue(pet);
 });
 
-
 duePets.sort((first, second) => second.daysSinceTreatment - first.daysSinceTreatment);
 
 console.log("MONTHLY FLEA/TICK TREATMENT REPORT");
