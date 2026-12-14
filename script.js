@@ -196,10 +196,10 @@ function isTreatmentDue(pet) {
   return pet.daysSinceTreatment > pet.treatmentInterval;
 }
 
+// Use existing function to determine which pets need treatment.
 const duePets = pets.filter((pet) => {
-  if (pet.exempt === true) {
-    return false;
-  }
+  return isTreatmentDue(pet);
+});
 
   return pet.daysSinceTreatment > pet.treatmentInterval;
 });
