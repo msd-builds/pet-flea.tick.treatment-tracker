@@ -1,5 +1,5 @@
 //Check for pets who are due for flea/tick treatment by comparing daysSinceTreatment and treatmentInterval.  Return pets that daysSince is greater than treatmentInterval.
-//Report in list longest since treatment first and then the total pets due.
+//Report in list longest since treatment first and then the total pets due with breakdown total of cats and dogs.
   
 const pets = [
   {
@@ -184,12 +184,11 @@ const pets = [
   }
 ];
 
-
 function isTreatmentDue(pet) {
   if (pet.exempt === true) {
     return false;
   }
-
+  
   return pet.daysSinceTreatment > pet.treatmentInterval;
 }
 
@@ -198,8 +197,6 @@ const duePets = pets.filter((pet) => {
   return isTreatmentDue(pet);
 });
 
-  return pet.daysSinceTreatment > pet.treatmentInterval;
-});
 
 duePets.sort((first, second) => second.daysSinceTreatment - first.daysSinceTreatment);
 
@@ -235,8 +232,6 @@ for (const pet of duePets) {
   `;
 }
 
-
-
 console.log(`Total pets due for flea/tick treatment: ${duePets.length}`);
 
 
@@ -260,6 +255,3 @@ document.getElementById("cat-count").textContent = catCount;
 
 console.log(`Dogs needing treatment: ${dogCount}`);
 console.log(`Cats needing treatment: ${catCount}`);
-
-
-
