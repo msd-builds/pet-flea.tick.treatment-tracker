@@ -233,7 +233,6 @@ for (const pet of duePets) {
 
 console.log(`Total pets due for flea/tick treatment: ${duePets.length}`);
 
-
 let dogCount = 0;
 let catCount = 0;
 
@@ -247,9 +246,7 @@ for (const pet of duePets) {
 
 // Display treatment totals on the webpage
 document.getElementById("total-due").textContent = duePets.length;
-
 document.getElementById("dog-count").textContent = dogCount;
-
 document.getElementById("cat-count").textContent = catCount;
 
 console.log(`Dogs needing treatment: ${dogCount}`);
