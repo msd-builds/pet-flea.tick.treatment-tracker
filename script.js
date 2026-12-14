@@ -1,7 +1,4 @@
-//List of pets
 //Check for pets who are due for flea/tick treatment by comparing daysSinceTreatment and treatmentInterval.  Return pets that daysSince is greater than treatmentInterval.
-//check every pet.
-//check for exempted pets. true/false
 //Report in list longest since treatment first and then the total pets due.
   
 const pets = [
