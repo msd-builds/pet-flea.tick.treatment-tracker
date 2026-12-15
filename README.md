@@ -1,8 +1,8 @@
 # Flea & Tick Treatment Tracker
-Shows a report for pets needing their flea and tick treatment. It is for any pet owner who struggles to keep track of treatments because of numerous pets and different medicines used.
+A personal pet management tool for pet sitters managing care for multiple pets.  Shows a summary of pets due for their flea and tick treatment. It is a prototype pet-care tracking application that helps pet owners and caregivers identify animals due for flea and tick treatment, review medication intervals, and recognize treatment exemptions.  
 
 ## The Problem
-This tool provides a summary report of the pets, dogs and cats, who are due for their flea and tick treatment and an exemption rule if a pet cannot use treatment.  It produces the total number of pets due, broken down into dogs and cats, and individual pet cards with their details for medicine used.  
+This tool provides a summary report of the pets, dogs and cats, who are due for their flea and tick treatment and an exemption rule if a pet cannot use any treatment.  It produces the total number of pets due, broken down into dogs and cats, and individual pet cards with their details for medicine used. The summary is determined by determining number of days since last treatment date, comparing to the duration of the medicine, and calculating if the pet is due. 
 
 ## How to run it
 
@@ -37,9 +37,7 @@ Cat
 
 Medication: WhiskerShield Topical
 
-Treatment Duration: 30
 
-240 days since treatment
 ```
 
 ## How I built it
@@ -56,7 +54,7 @@ I asked for a developer viewpoint of my comments in code.  I used the hint, look
 
 ## What I would change next
 
-- With more time, I would include the pet's weight since most flea/tick treatments may change dosage requirements based on weight.  I would add a toggle button to view all of the pets' individual cards, and toggle button back to just those needing treatment.  Also, I would provide a form to add new pets to the list and a method for storing cards of any who were deceased since last report.
+- With more time, I would include the pet's weight since most flea/tick treatments may change dosage requirements based on weight.  I would provide a form to add new pets to the list and a method for removing pets, with a method to store pet cards of any who were deceased.
 
 ## Files
 
