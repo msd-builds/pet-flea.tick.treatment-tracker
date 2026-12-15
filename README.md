@@ -50,6 +50,7 @@ function treatment due.  I removed the duplicated logic myself by changing treat
 Asked for a review of my spacing and indentation of code for readability. I located areas and made changes by deleting extra space between rows and a correction to indentation.
 Asked for issues that could arise based on my idea of treatment interval. Greater than vs greater than or equal to.  Mine are set at fictional duration periods for fictional flea/tick meds.  Meaning that the day to consider administering next dose should be greater than (never equal to) treatment interval.  AI suggested that this is a business decision, a real- world treatment rule idea, but my use for tracking pets is fictional and does not provide veterinarian advice.  Rejected any changes to the interval since data is invented.
 I asked for a developer viewpoint of my comments in code.  I used the hint, looked for comments that were obvious to the reader in the code.  I removed any comments that were obvious by the code’s descriptors.
+Asked for help understanding how to replace manually entered treatment-day counts with automatic date calculations. AI guided me through creating a JavaScript function using the Date object, connecting that function to my existing treatment-due logic, updating sorting, and changing the console and pet-card displays.  I entered the changes into my own program, tested the results, and worked through display and formatting issues with AI guidance. 
 
 
 ## What I would change next
