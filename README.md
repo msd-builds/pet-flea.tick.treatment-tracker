@@ -16,9 +16,6 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 ## What it looks like when it works
 
 ```
-Flea & Tick Treatment Tracker
-Keeping pets healthy and protected.
-
 Treatment Summary
 7
 Pets Due
@@ -29,13 +26,16 @@ Dogs Needing Treatment
 4
 Cats Needing Treatment
 
-Pets Needing Treatment
-DeeDee
+Pets
+View All Pets
+Buggs
 Cat
 
 11 year(s) old
 
 Medication: WhiskerShield Topical
+
+Treatment Duration: 30
 
 
 ```
