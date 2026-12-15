@@ -47,7 +47,12 @@ Treatment Duration: 30
 - Written in JavaScript, HTML and CSS, first as a pen on CodePen, then kept here and published with GitHub Pages.
 - The data is invented. And is not a recommendation or medical guidance from a veterinarian on treatment of your own pets.
 - I decided to list the specific attributes for each pet on their cards to make it easy to see the treatment name and duration, age of pet, for the purposes of purchasing their next dose.
-- AI use: [what My Code Coach helped with, what you kept, changed or rejected, and why. Copy the short version of your AI-use note.]
+- AI use - I asked for hints to remove duplicated logic in function for filtering pets and the filter 
+function treatment due.  I removed the duplicated logic myself by changing treatment filter to reuse existing function.  
+Asked for a review of my spacing and indentation of code for readability. I located areas and made changes by deleting extra space between rows and a correction to indentation.
+Asked for issues that could arise based on my idea of treatment interval. Greater than vs greater than or equal to.  Mine are set at fictional duration periods for fictional flea/tick meds.  Meaning that the day to consider administering next dose should be greater than (never equal to) treatment interval.  AI suggested that this is a business decision, a real- world treatment rule idea, but my use for tracking pets is fictional and does not provide veterinarian advice.  Rejected any changes to the interval since data is invented.
+I asked for a developer viewpoint of my comments in code.  I used the hint, looked for comments that were obvious to the reader in the code.  I removed any comments that were obvious by the code’s descriptors.
+
 
 ## What I would change next
 
