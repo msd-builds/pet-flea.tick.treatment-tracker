@@ -168,7 +168,7 @@ const pets = [
     name: "Buggs",
     age: 11,
     species: "Cat",
-    lastTreatmentDate: "2016-04-19",
+    lastTreatmentDate: "2026-04-19",
     medication: "WhiskerShield Topical",
     treatmentInterval: 30,
     exempt: false
@@ -238,7 +238,7 @@ let displayedPets = duePets;
 let showAllPets = false;
 for (const pet of displayedPets) {
   console.log(
-    `${pet.name} | ${pet.species} | ${pet.medication} | ${getDaysSinceTreatment(pet)} days since treatment`
+    `${pet.name} | ${pet.species} | ${pet.lastTreatmentDate} | ${pet.medication} | ${getDaysSinceTreatment(pet)} days since treatment`
 );
 }
 
@@ -247,11 +247,12 @@ for (const pet of duePets) {
   petList.innerHTML += `
     <div class="pet-card ${pet.exempt === true ? "exempt-card" : ""}">
       <h3 class="${pet.exempt === true ? "exempt-name" : ""}">${pet.name}</h3>
-      <p>${pet.species}</p>
+      <p>${pet.species}</p>      
       <p>${pet.age} year(s) old</p>
       <p>Medication: ${pet.medication}</p>
       <p>${pet.exempt === true ? "Exempt from treatment" : ""}</p>
       <p>Treatment Duration:  ${pet.treatmentInterval}</p>
+      <p>Date Last Given:  ${pet.lastTreatmentDate}</p>
       <p>${getDaysSinceTreatment(pet)} days since treatment</p>
     </div>
   `;
@@ -293,13 +294,15 @@ toggleButton.addEventListener("click", () => {
     petList.innerHTML += `
       <div class="pet-card ${pet.exempt === true ? "exempt-card" : ""}">
         <h3 class="${pet.exempt === true ? "exempt-name" : ""}">${pet.name}</h3>
-        <p>${pet.species}</p>
+        <p>${pet.species}</p>      
         <p>${pet.age} year(s) old</p>
         <p>Medication: ${pet.medication}</p>
         <p>${pet.exempt === true ? "Exempt from treatment" : ""}</p>
         <p>Treatment Interval: ${pet.treatmentInterval}</p>
+        <p>Date Last Given:  ${pet.lastTreatmentDate}</p>
         <p>${getDaysSinceTreatment(pet)} days since treatment</p>
       </div>
     `;
     }
   });
+
