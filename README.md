@@ -16,7 +16,30 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 ## What it looks like when it works
 
 ```
-[Copy the first few lines of what your page shows, from a run that followed the steps above.]
+Flea & Tick Treatment Tracker
+Keeping pets healthy and protected.
+
+Treatment Summary
+7
+Pets Due
+
+3
+Dogs Needing Treatment
+
+4
+Cats Needing Treatment
+
+Pets Needing Treatment
+DeeDee
+Cat
+
+11 year(s) old
+
+Medication: WhiskerShield Topical
+
+Treatment Duration: 30
+
+240 days since treatment
 ```
 
 ## How I built it
