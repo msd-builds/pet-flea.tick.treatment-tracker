@@ -184,58 +184,80 @@ const pets = [
   }
 ];
 
+// Connect JavaScript to the HTML pet list
+const petList = document.getElementById("pet-list");
+const toggleButton = document.getElementById("toggle-pets-button");
+
+function getDaysSinceTreatment(pet) {
+  const treatmentDate = new Date(`${pet.lastTreatmentDate}T00:00:00Z`);
+  const today = new Date();
+
+  const todayDate = Date.UTC(
+    today.getFullYear(),
+    today.getMonth(),
+    today.getDate()
+  );
+
+  const treatmentDateMs = Date.UTC(
+    treatmentDate.getUTCFullYear(),
+    treatmentDate.getUTCMonth(),
+    treatmentDate.getUTCDate()
+  );
+
+  return Math.floor((todayDate - treatmentDateMs) / (1000 * 60 * 60 * 24));
+}
+
+let dogCount = 0;
+let catCount = 0;
 
 function isTreatmentDue(pet) {
   if (pet.exempt === true) {
     return false;
   }
   
-  return pet.daysSinceTreatment > pet.treatmentInterval;
+  return getDaysSinceTreatment(pet) > pet.treatmentInterval;
 }
 
 // Use existing function to determine which pets need treatment.
-const duePets = pets.filter((pet) => {
+let duePets = pets.filter((pet) => {
   return isTreatmentDue(pet);
 });
 
-duePets.sort((first, second) => second.daysSinceTreatment - first.daysSinceTreatment);
+duePets.sort((first, second) => {
+  return getDaysSinceTreatment(second) - getDaysSinceTreatment(first);
+});
 
-console.log("MONTHLY FLEA/TICK TREATMENT REPORT");
+console.log("FLEA/TICK TREATMENT REPORT");
 
 if (duePets.length === 0) {
   console.log("No pets are due for treatment.");
 }
 
-for (const pet of duePets) {
+//connect button to display either duePets or all pets
+let displayedPets = duePets;
+let showAllPets = false;
+for (const pet of displayedPets) {
   console.log(
-    `${pet.name} | ${pet.species} | ${pet.medication} | ${pet.daysSinceTreatment} days since treatment`
-  );
+    `${pet.name} | ${pet.species} | ${pet.medication} | ${getDaysSinceTreatment(pet)} days since treatment`
+);
 }
-
-// Connect JavaScript to the HTML pet list
-const petList = document.getElementById("pet-list");
-
-// Clear the pet list
-petList.innerHTML = "";
 
 // Display each pet due for treatment
 for (const pet of duePets) {
   petList.innerHTML += `
-    <div class="pet-card">
-      <h3>${pet.name}</h3>
+    <div class="pet-card ${pet.exempt === true ? "exempt-card" : ""}">
+      <h3 class="${pet.exempt === true ? "exempt-name" : ""}">${pet.name}</h3>
       <p>${pet.species}</p>
       <p>${pet.age} year(s) old</p>
       <p>Medication: ${pet.medication}</p>
+      <p>${pet.exempt === true ? "Exempt from treatment" : ""}</p>
       <p>Treatment Duration:  ${pet.treatmentInterval}</p>
-      <p>${pet.daysSinceTreatment} days since treatment</p>
+      <p>${getDaysSinceTreatment(pet)} days since treatment</p>
     </div>
   `;
 }
 
 console.log(`Total pets due for flea/tick treatment: ${duePets.length}`);
-
-let dogCount = 0;
-let catCount = 0;
 
 for (const pet of duePets) {
   if (pet.species === "Dog") {
@@ -252,3 +274,32 @@ document.getElementById("cat-count").textContent = catCount;
 
 console.log(`Dogs needing treatment: ${dogCount}`);
 console.log(`Cats needing treatment: ${catCount}`);
+
+toggleButton.addEventListener("click", () => {  
+    if (showAllPets === true) {
+    showAllPets = false;
+    displayedPets = duePets;
+    toggleButton.textContent = "View All Pets";
+  } else {
+    showAllPets = true;
+    displayedPets = pets;
+    toggleButton.textContent = "View Pets Due";
+  }
+
+ petList.innerHTML = "";
+    
+  
+    for (const pet of displayedPets) {
+    petList.innerHTML += `
+      <div class="pet-card ${pet.exempt === true ? "exempt-card" : ""}">
+        <h3 class="${pet.exempt === true ? "exempt-name" : ""}">${pet.name}</h3>
+        <p>${pet.species}</p>
+        <p>${pet.age} year(s) old</p>
+        <p>Medication: ${pet.medication}</p>
+        <p>${pet.exempt === true ? "Exempt from treatment" : ""}</p>
+        <p>Treatment Interval: ${pet.treatmentInterval}</p>
+        <p>${getDaysSinceTreatment(pet)} days since treatment</p>
+      </div>
+    `;
+    }
+  });
