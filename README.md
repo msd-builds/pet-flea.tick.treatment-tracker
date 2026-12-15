@@ -1,5 +1,5 @@
 # Flea & Tick Treatment Tracker
-A personal pet management tool for pet sitters managing care for multiple pets.  Shows a summary of pets due for their flea and tick treatment. It is a prototype pet-care tracking application that helps pet owners and caregivers identify animals due for flea and tick treatment, review medication intervals, and recognize treatment exemptions.  
+A personal pet management tool for pet sitters managing care for multiple pets.  Shows a summary of pets due for their flea and tick treatment, and a section with individual pet cards. It is a prototype pet-care tracking application that helps pet owners and caregivers identify animals due for flea and tick treatment, review medication intervals, and recognize treatment exemptions.  
 
 ## The Problem
 This tool provides a summary report of the pets, dogs and cats, who are due for their flea and tick treatment and an exemption rule if a pet cannot use any treatment.  It produces the total number of pets due, broken down into dogs and cats, and individual pet cards with their details for medicine used. The summary is determined by determining number of days since last treatment date, comparing to the duration of the medicine, and calculating if the pet is due. 
