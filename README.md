@@ -8,7 +8,7 @@ This tool provides a summary report of the pets, dogs and cats, who are due for 
 
 You need nothing installed.
 
-1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
+1. Open the [live page](https://msd-builds.github.io/pet-flea.tick.treatment-tracker)
 2. You will see the Treatment Summary of Pets Due for their flea and tick treatment.  With the breakdown of how many are dogs and cats needing treatment.  Following the summary the individual pets with their information card are provided.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
