@@ -9,7 +9,7 @@ This tool provides a summary report of the pets, dogs and cats, who are due for 
 You need nothing installed.
 
 1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
-2. [What the visitor sees, or what to type or click, and what happens.]
+2. You will see the Treatment Summary of Pets Due for their flea and tick treatment.  With the breakdown of how many are dogs and cats needing treatment.  Following the summary the individual pets with their information card are provided.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
 
@@ -22,13 +22,13 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 ## How I built it
 
 - Written in JavaScript, HTML and CSS, first as a pen on CodePen, then kept here and published with GitHub Pages.
-- The data is invented. [Or: the data is my own applications, company and role only.]
-- [One decision you made, and why you made it.]
+- The data is invented. And is not a recommendation or medical guidance from a veterinarian on treatment of your own pets.
+- I decided to list the specific attributes for each pet on their cards to make it easy to see the treatment name and duration, age of pet, for the purposes of purchasing their next dose.
 - AI use: [what My Code Coach helped with, what you kept, changed or rejected, and why. Copy the short version of your AI-use note.]
 
 ## What I would change next
 
-- [One or two things you would add or fix with more time.]
+- With more time, I would include the pet's weight since most flea/tick treatments may change dosage requirements based on weight.  I would add a toggle button to view all of the pets' individual cards, and toggle button back to just those needing treatment.  Also, I would provide a form to add new pets to the list and a method for storing cards of any who were deceased since last report.
 
 ## Files
 
@@ -36,7 +36,6 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 - `style.css`: [what it styles]
 - `script.js`: [what it holds and does]
 - `plan.md`: my capstone plan from the course
-
 
 ## How to run it
 
