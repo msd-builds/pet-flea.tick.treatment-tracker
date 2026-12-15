@@ -27,17 +27,19 @@ Dogs Needing Treatment
 Cats Needing Treatment
 
 Pets
-View All Pets
-Buggs
+View Pets Due
+Archie
 Cat
 
-11 year(s) old
+1 year(s) old
 
-Medication: WhiskerShield Topical
+Medication: KittyGuard Oral
 
-Treatment Duration: 30
+Treatment Interval: 30
 
+Date Last Given: 2026-11-15
 
+30 days since treatment
 ```
 
 ## How I built it
