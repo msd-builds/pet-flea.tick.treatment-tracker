@@ -47,6 +47,15 @@ section {
   box-shadow: 0 2px 5px rgba(0, 0,0, 0.08);
   }
 
+.exempt-card {
+  background-color: #F5E6C8;
+  border: 2px solid #C49A45;
+}
+
+.exempt-name {
+  color: #9A6415;
+}
+
 .pet-card h3 {
   color: #474F3B;
   font-family: Georgia, serif;
