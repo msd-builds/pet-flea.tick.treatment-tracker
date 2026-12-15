@@ -6,7 +6,7 @@ const pets = [
     name: "Archie",
     age: 1,
     species: "Cat",
-    daysSinceTreatment: 30,
+    lastTreatmentDate: "2026-11-15",
     medication: "KittyGuard Oral",
     treatmentInterval: 30,
     exempt: false
@@ -15,7 +15,7 @@ const pets = [
     name: "Boogie",
     age: 1.5,
     species: "Cat",
-    daysSinceTreatment: 12,
+    lastTreatmentDate: "2026-12-03",
     medication: "PurrProtect Collar",
     treatmentInterval: 90,
     exempt: false
@@ -24,7 +24,7 @@ const pets = [
     name: "Queen",
     age: 1.25,
     species: "Cat",
-    daysSinceTreatment: 12,
+    lastTreatmentDate: "2026-12-03",
     medication: "WhiskerShield Topical",
     treatmentInterval: 30,
     exempt: false
@@ -33,7 +33,7 @@ const pets = [
     name: "Pearl",
     age: 13,
     species: "Cat",
-    daysSinceTreatment: 28,
+    lastTreatmentDate: "2026-11-17",
     medication: "WhiskerShield Topical",
     treatmentInterval: 30,
     exempt: true
@@ -42,7 +42,7 @@ const pets = [
     name: "Zee",
     age: 13,
     species: "Cat",
-    daysSinceTreatment: 28,
+    lastTreatmentDate: "2026-11-17",
     medication: "TickShieldMax Topical",
     treatmentInterval: 45,
     exempt: false
@@ -51,7 +51,7 @@ const pets = [
     name: "Mia",
     age: 3,
     species: "Cat",
-    daysSinceTreatment: 42,
+    lastTreatmentDate: "2026-11-03",
     medication: "FurFortify Oral",
     treatmentInterval: 60,
     exempt: false
@@ -60,7 +60,7 @@ const pets = [
     name: "Baby D",
     age: 1,
     species: "Dog",
-    daysSinceTreatment: 31,
+    lastTreatmentDate: "2026-11-14",
     medication: "FleaGuardPlus Oral",
     treatmentInterval: 30,
     exempt: false
@@ -69,7 +69,7 @@ const pets = [
     name: "Sarge",
     age: 0.5,
     species: "Dog",
-    daysSinceTreatment: 60,
+    lastTreatmentDate: "2026-10-16",
     medication: "FleaGuardPlus Oral",
     treatmentInterval: 30,
     exempt: false
@@ -78,7 +78,7 @@ const pets = [
     name: "Lucky",
     age: 3,
     species: "Cat",
-    daysSinceTreatment: 5,
+    lastTreatmentDate: "2026-12-10",
     medication: "TickShieldMax Topical",
     treatmentInterval: 45,
     exempt: false
@@ -87,7 +87,7 @@ const pets = [
     name: "Boots",
     age: 3,
     species: "Cat",
-    daysSinceTreatment: 6,
+    lastTreatmentDate: "2026-12-09",
     medication: "TickShieldMax Topical",
     treatmentInterval: 45,
     exempt: false
@@ -96,7 +96,7 @@ const pets = [
     name: "Maxx",
     age: 1.5,
     species: "Cat",
-    daysSinceTreatment: 25,
+    lastTreatmentDate: "2026-11-20",
     medication: "BugBlockerPro Collar",
     treatmentInterval: 120,
     exempt: false
@@ -105,7 +105,7 @@ const pets = [
     name: "Whiskers",
     age: 1.5,
     species: "Cat",
-    daysSinceTreatment: 25,
+    lastTreatmentDate: "2026-11-20",
     medication: "BugBlockerPro Collar",
     treatmentInterval: 120,
     exempt: false
@@ -114,7 +114,7 @@ const pets = [
     name: "Dolly",
     age: 14.5,
     species: "Dog",
-    daysSinceTreatment: 360,
+    lastTreatmentDate: "2025-12-14",
     medication: "PestAwayUltra Oral",
     treatmentInterval: 60,
     exempt: true
@@ -123,7 +123,7 @@ const pets = [
     name: "King",
     age: 1,
     species: "Dog",
-    daysSinceTreatment: 24,
+    lastTreatmentDate: "2026-11-21",
     medication: "FleaGuardPlus Oral",
     treatmentInterval: 30,
     exempt: false
@@ -132,7 +132,7 @@ const pets = [
     name: "Buddy Boy",
     age: 0.5,
     species: "Dog",
-    daysSinceTreatment: 10,
+    lastTreatmentDate: "2026-12-05",
     medication: "Canine Clear Topical",
     treatmentInterval: 30,
     exempt: false
@@ -141,7 +141,7 @@ const pets = [
     name: "Aspen",
     age: 5,
     species: "Dog",
-    daysSinceTreatment: 29,
+    lastTreatmentDate: "2026-11-16",
     medication: "TailSafe Spray",
     treatmentInterval: 14,
     exempt: false
@@ -150,7 +150,7 @@ const pets = [
     name: "DeeDee",
     age: 11,
     species: "Cat",
-    daysSinceTreatment: 240,
+    lastTreatmentDate: "2026-04-19",
     medication: "WhiskerShield Topical",
     treatmentInterval: 30,
     exempt: false
@@ -159,7 +159,7 @@ const pets = [
     name: "Shadow Dancer",
     age: 12,
     species: "Cat",
-    daysSinceTreatment: 240,
+    lastTreatmentDate: "2026-04-19",
     medication: "WhiskerShield Topical",
     treatmentInterval: 30,
     exempt: false
@@ -168,7 +168,7 @@ const pets = [
     name: "Buggs",
     age: 11,
     species: "Cat",
-    daysSinceTreatment: 240,
+    lastTreatmentDate: "2016-04-19",
     medication: "WhiskerShield Topical",
     treatmentInterval: 30,
     exempt: false
@@ -177,12 +177,13 @@ const pets = [
     name: "Zero",
     age: 6,
     species: "Cat",
-    daysSinceTreatment: 90,
+    lastTreatmentDate: "2026-09-16",
     medication: "TickShieldMax Topical",
     treatmentInterval: 45,
     exempt: false
   }
 ];
+
 
 function isTreatmentDue(pet) {
   if (pet.exempt === true) {
